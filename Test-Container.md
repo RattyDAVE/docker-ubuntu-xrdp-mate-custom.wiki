@@ -37,3 +37,8 @@ apt-get -y install language-pack-de language-pack-gnome-de
 locale-gen de_DE.UTF-8
 update-locale LANG=de_DE.UTF-8
 ```
+
+Example client run.
+```
+xfreerdp /size:1920x1140 /kbd:0x00000809 /v:192.168.1.12:3389 /gdi:hw /drive:home,/home/dave +clipboard /sound:sys:alsa +glyph-cache
+```
